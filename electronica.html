@@ -336,7 +336,7 @@
         <a href="https://iaworldcenter-creator.github.io/ofertas-y-liquidaciones-/" class="px-2.5 py-1 rounded-xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-red-500 text-red-300 text-xs font-bold flex items-center gap-1.5 shrink-0 transition"><i class="fa-solid fa-tags text-[11px]"></i> Liquidaciones</a>
         </div>
       <div class="shrink-0 flex items-center pl-1 border-l border-slate-800">
-        <button id="header-account-btn" onclick="toggleAccountModal()" aria-label="Mi Cuenta, Domicilio y Cashback" title="Mi Cuenta y Cashback" class="cursor-pointer active:scale-95 transition"></button>
+        <button id="header-account-btn" onclick="toggleAccountModal()" aria-label="Mi Cuenta y Domicilio" title="Mi Cuenta y Domicilio" class="cursor-pointer active:scale-95 transition"></button>
       </div>
     </div>
 
@@ -714,7 +714,7 @@
 </div>
 <div class="bg-teal-950/80 border-t border-teal-500/30 p-4 min-h-[90px] flex items-center justify-center text-center">
 <span class="text-xs font-mono font-bold text-teal-300 uppercase tracking-wide leading-relaxed">
-                  ACUMULA PUNTOS EN CADA COMPRA<br/>OBTÉN CASHBACK Y RECOMPENSAS EXCLUSIVAS EN TODOS TUS ENSAMBLES Y REFACCIONES.
+                  DISFRUTA PRECIOS DIRECTOS Y ATENCIÓN PERSONALIZADA EN TODOS TUS ENSAMBLES Y REFACCIONES.
                 </span>
 </div>
 </div>
@@ -893,7 +893,7 @@
 </div>
 <div class="bg-teal-950/80 border-t border-teal-500/30 p-4 min-h-[90px] flex items-center justify-center text-center">
 <span class="text-xs font-mono font-bold text-teal-300 uppercase tracking-wide leading-relaxed">
-                  ACUMULA PUNTOS EN CADA COMPRA<br/>OBTÉN CASHBACK Y RECOMPENSAS EXCLUSIVAS EN TODOS TUS ENSAMBLES Y REFACCIONES.
+                  DISFRUTA PRECIOS DIRECTOS Y ATENCIÓN PERSONALIZADA EN TODOS TUS ENSAMBLES Y REFACCIONES.
                 </span>
 </div>
 </div>
@@ -1249,8 +1249,8 @@
                 Acepto la política de cookies para optimizar búsquedas y respuestas rápidas del asistente virtual de VECTEC.
               </label>
 </div>
-<button aria-label="Registrarme y Acumular Cashback" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold py-3.5 rounded-xl text-sm transition shadow-lg" type="submit">
-<i class="fa-solid fa-user-plus mr-1"></i> Registrarme y Acumular Cashback
+<button aria-label="Registrarme para Recibir Novedades" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold py-3.5 rounded-xl text-sm transition shadow-lg" type="submit">
+<i class="fa-solid fa-user-plus mr-1"></i> Registrarme y Recibir Novedades
             </button>
 </form>
 </div>
@@ -1446,19 +1446,19 @@
           </div>
         </div>
 
-        <!-- COLUMNA 3: AHORRO, CASHBACK Y DESPACHO LOCAL -->
+        <!-- COLUMNA 3: PRECIOS DIRECTOS Y DESPACHO LOCAL -->
         <div class="space-y-3">
           <h3 class="font-bold text-cyan-300 uppercase tracking-wider text-xs font-mono flex items-center gap-2">
-            <i class="fa-solid fa-coins text-emerald-400" aria-hidden="true"></i> Ahorro, Cashback & Despacho Local
+            <i class="fa-solid fa-truck-fast text-emerald-400" aria-hidden="true"></i> Precios Directos & Despacho Local
           </h3>
           <div class="space-y-2 text-slate-200 text-[11px] leading-relaxed">
             <div class="bg-slate-900/90 p-3 rounded-2xl border border-emerald-500/40 space-y-1">
               <div class="flex items-center gap-2 text-emerald-300 font-mono font-black text-xs">
-                <i class="fa-solid fa-piggy-bank text-amber-400" aria-hidden="true"></i>
-                <span>5% DE CASHBACK EN CADA COMPRA</span>
+                <i class="fa-solid fa-tags text-amber-400" aria-hidden="true"></i>
+                <span>PRECIOS DIRECTOS NETOS EN MXN</span>
               </div>
               <p class="text-[10.5px] text-slate-300">
-                Registra tu teléfono al ordenar para acumular saldo electrónico reutilizable en todas las boutiques.
+                Catálogo actualizado con precios netos sobre costo mayorista para ofrecer el mejor precio desde la primera pieza.
               </p>
             </div>
 
@@ -1481,7 +1481,7 @@
         <div class="bg-slate-900/60 border border-slate-800 p-3 rounded-xl max-w-5xl mx-auto space-y-1">
           <p class="text-amber-300 font-bold">
             <i class="fa-solid fa-calendar-check text-amber-400 mr-1" aria-hidden="true"></i>
-            Vigencia de Precios y Promociones: Precios de lista y promociones de apertura (-25%) válidos del 24 al 29 de Agosto de 2026.
+            Vigencia de Precios: Precios directos netos en MXN sujetos a actualización continua conforme a tipo de cambio y existencias.
           </p>
           <p class="text-slate-300">
             <i class="fa-solid fa-triangle-exclamation text-amber-400 mr-1" aria-hidden="true"></i>
@@ -4446,7 +4446,7 @@
             <button onclick="removeFromCart('${item.sku}')" class="text-slate-300 hover:text-red-400 text-xs cursor-pointer"><i class="fa-solid fa-trash-can"></i></button>
           </div>
           <div class="flex justify-between items-center mt-1">
-            <span class="text-xs font-black ${isZero ? 'text-slate-300 line-through' : 'text-amber-400'}">$${price.toFixed(2)}</span>
+            <span class="text-xs font-black ${isZero ? 'text-slate-400 opacity-75' : 'text-amber-400'}">$${price.toFixed(2)}</span>
             <div class="flex items-center gap-2.5 bg-slate-900 border border-slate-800 rounded-lg px-2 py-0.5">
               <button onclick="changeQuantity('${item.sku}', -1)" class="text-[10px] text-slate-300 hover:text-white cursor-pointer"><i class="fa-solid fa-minus"></i></button>
               <span class="text-[11px] font-mono font-bold w-3 text-center ${isZero ? 'text-red-400 font-black' : 'text-slate-300'}">${qty}</span>
@@ -4480,15 +4480,9 @@
           }
         };
 
-        const hasDiscount = p.precio_original && parseFloat(p.precio_original) > parseFloat(p.precio);
-        const discountBadge = hasDiscount ? `<span class="absolute top-3 right-3 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-[9px] font-black uppercase px-2 py-0.5 rounded-full tracking-wider z-10">45% OFF</span>` : '';
+        const discountBadge = '';
 
-        const priceBlock = hasDiscount ? `
-          <div class="flex items-center gap-2 mt-1">
-            <span class="line-through text-slate-300 text-[10px]">$${Math.floor(p.precio_original)}</span>
-            <span class="text-sm font-black text-white">$${Math.floor(p.precio)} MXN</span>
-          </div>
-        ` : `
+        const priceBlock = `
           <div class="flex items-center gap-2 mt-1">
             <span class="text-sm font-black text-white">$${Math.floor(p.precio)} MXN</span>
           </div>
@@ -4821,7 +4815,7 @@
       event.preventDefault();
       const email = document.getElementById('lealtad-email').value;
       const phone = document.getElementById('lealtad-phone').value;
-      alert(`¡Felicidades! Te has registrado con éxito al Club de Socios de VECTEC.\nCorreo: ${email}\nTeléfono: ${phone}\nPronto recibirás notificaciones y cashback acumulable para tus próximas compras.`);
+      alert(`¡Felicidades! Te has registrado con éxito al Club de Socios de VECTEC.\nCorreo: ${email}\nTeléfono: ${phone}\nPronto recibirás notificaciones sobre existencias y lanzamientos para tus próximas compras.`);
       document.getElementById('form-lealtad').reset();
     }
 
